@@ -1,0 +1,6 @@
+# Allowlist-only policy: never leak .DS_Store, .env, logs, or temp files into public CDN repo
+*
+!.gitignore
+!README.md
+!audio/
+!audio/*.m4a
